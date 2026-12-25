@@ -1,5 +1,4 @@
-
-# 📝 Pannonians Blog – React blog aplikacija
+# Pannonians Blog - React blog aplikacija
 
 Ovo je jednostavna blog aplikacija napravljena u React-u kao deo zadatka za poziciju.
 
@@ -7,23 +6,19 @@ Aplikacija koristi REST API servis [JSONPlaceholder](https://jsonplaceholder.typ
 
 Demo: [Demo](https://www.youtube.com/watch?v=suFUfkZHzSE&ab_channel=%D0%A0%D0%B0%D0%B4%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%9C%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B) 
 
----
+## Funkcionalnosti
 
-## 🚀 Funkcionalnosti
+- Korišćenje React 18 i Vite
+- Upravljanje stanjem uz pomoć Redux Toolkit
+- Dohvata 20 najnovijih postova sa JSONPlaceholder API-ja
+- Na početnoj stranici prikazuje se naslov i prvih 30 karaktera sadržaja posta uz link "read more"
+- Klik vodi na posebnu stranicu sa detaljnim prikazom celog posta
+- Stranica pojedinačnog posta podržava osvežavanje i direktan pristup putem URL-a
+- Dugme za povratak na početnu stranicu
+- Jednostavan dizajn u SCSS-u
+- (Opciono) Storybook za testiranje i prikaz komponenti
 
-- ✅ Korišćenje **React 18** i **Vite**
-- ✅ Upravljanje stanjem uz pomoć **Redux Toolkit**
-- ✅ Dohvata **20 najnovijih postova** sa JSONPlaceholder API-ja
-- ✅ Na početnoj stranici prikazuje se naslov i prvih 30 karaktera sadržaja posta uz link “read more”
-- ✅ Klik vodi na posebnu stranicu sa detaljnim prikazom celog posta
-- ✅ Stranica pojedinačnog posta podržava osvežavanje i direktan pristup putem URL-a
-- ✅ Dugme za povratak na početnu stranicu
-- ✅ Minimalistički, vizuelno prijatan dizajn sa SCSS-om
-- ✅ (Opciono) **Storybook** za testiranje i prikaz komponenti
-
----
-
-## 🧱 Korišćene tehnologije
+## Korišćene tehnologije
 
 - [React](https://react.dev/)
 - [Redux Toolkit](https://redux-toolkit.js.org/)
@@ -32,9 +27,7 @@ Demo: [Demo](https://www.youtube.com/watch?v=suFUfkZHzSE&ab_channel=%D0%A0%D0%B0
 - [Vite](https://vitejs.dev/)
 - (Opciono) [Storybook](https://storybook.js.org/)
 
----
-
-## 📁 Struktura projekta
+## Struktura projekta
 
 ```
 src/
@@ -47,9 +40,7 @@ src/
 └── main.jsx           # Ulazna tačka
 ```
 
----
-
-## 📦 Pokretanje aplikacije lokalno
+## Pokretanje aplikacije lokalno
 
 ```bash
 # Instalacija zavisnosti
@@ -59,7 +50,7 @@ npm install
 npm run dev
 ```
 
-### 📖 Pokretanje Storybook-a (opciono)
+### Pokretanje Storybook-a (opciono)
 
 ```bash
 npm run storybook
@@ -67,31 +58,23 @@ npm run storybook
 
 U Storybook-u se testiraju komponente:
 
-- `PostExcerpt` – prikaz skraćenog posta na početnoj stranici
+- `PostExcerpt` - prikaz skraćenog posta na početnoj stranici
 
----
+## API koji se koristi
 
-## 🌐 API koji se koristi
+- [JSONPlaceholder](https://jsonplaceholder.typicode.com/) - fiktivni REST API za testiranje
 
-- [JSONPlaceholder](https://jsonplaceholder.typicode.com/) – fiktivni REST API za testiranje
-
----
-
-## 📄 Napomena
+## Napomena
 
 - Podaci se keširaju pomoću Redux-a i ne povlače se više puta
 - Aplikacija koristi `createAsyncThunk`, `useSelector`, `useDispatch` i `react-router-dom`
 - Sve funkcionalnosti su u skladu sa zadatom specifikacijom
 
----
+## Autor
 
-## 👤 Autor
+Radoslav  
+Zadatak za konkursnu poziciju u firmi Pannonians DOO
 
-**Radoslav**  
-Zadatak za konkursnu poziciju u firmi **Pannonians DOO**
-
----
-
-## 📎 Licenca
+## Licenca
 
 Projekat je napravljen u edukativne i evaluacione svrhe.
